@@ -24,13 +24,13 @@ Conditions allow you to customize the behavior of gossip selection by specifying
 - `OBJECTIVE_COMPLETE`
   - Description: This condition checks to see if a given objective on an active quest is complete. The player MUST be on the quest; else the check will always return `false`.
   - Usage:
-    - `12345,6789,"OBJECTIVE_COMPLETE;123;1`: Verifies the first objective for the quest with an ID of `123` is completed.
+    - `12345,6789,"OBJECTIVE_COMPLETE;123;1"`: Verifies the first objective for the quest with an ID of `123` is completed.
 - `OBJECTIVE_INCOMPLETE`
   - Description: This condition checks to see if a given objective on an active quest is incomplete. The player MUST be on the quest; else the check will always return `false`.
   - Usage:
-    - `12345,6789,"OBJECTIVE_INCOMPLETE;123;1`: Verifies the first objective for the quest with an ID of `123` is incomplete.
+    - `12345,6789,"OBJECTIVE_INCOMPLETE;123;1"`: Verifies the first objective for the quest with an ID of `123` is incomplete.
 
 ## Chaining Conditions Together
 Conditions can be chained together by separating them with a comma. You can have any number of conditions, provided the given type is supported. An example of chaining together a couple of conditions:
 
-`12345,6789,"!CT_EXPANSION;14,QUEST_ACTIVE;123`: Verifies the player is not in Shadowlands for Chromie Time and that they're on the quest with an ID of `123`.
+`12345,6789,"!CT_EXPANSION;14,QUEST_ACTIVE;123"`: Verifies the player is not in Shadowlands for Chromie Time and that they're on the quest with an ID of `123`.
