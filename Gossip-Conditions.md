@@ -2,6 +2,8 @@
 
 Conditions allow you to customize the behavior of gossip selection by specifying rules that determine when a specific gossip is selected or used. This page explains how to use conditions effectively to get the most out of the feature.
 
+_If any condition fails its check, then the gossip will not be selected. Nothing is returned in chat when a condition fails, so if something isn't working as it should, double check your conditions!_ 😊
+
 ## Available Condition Types
 - `!CT_EXPANSION`
   - Description: This condition checks to see if the player is **NOT** in a specific expansion for Chromie Time.
