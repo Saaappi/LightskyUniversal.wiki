@@ -17,3 +17,7 @@ Conditions allow you to customize the behavior of gossip selection by specifying
     - `16`: Dragonflight
   - Usage:
     - `12345,6789,"!CT_EXPANSION;14"`: Verifies the player is not in Shadowlands for Chromie Time.
+- `QUEST_ACTIVE`
+  - Description: This condition checks if the player is actively on a given quest by its ID.
+  - Usage:
+    - `12345,6789,"QUEST_ACTIVE;123"`: Verifies the player is on the quest with an ID of `123`.
