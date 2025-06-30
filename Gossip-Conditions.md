@@ -22,11 +22,13 @@ Conditions allow you to customize the behavior of gossip selection by specifying
   - Usage:
     - `12345,6789,"QUEST_ACTIVE;123"`: Verifies the player is on the quest with an ID of `123`.
 - `OBJECTIVE_COMPLETE`
-  - Description: This condition checks to see if a given objective on an active quest is complete. The player MUST be on the quest; else the check will always return `false`.
+  - Note: This condition will automatically conduct a `QUEST_ACTIVE` condition check.
+  - Description: This condition checks to see if a given objective on an active quest is complete.
   - Usage:
     - `12345,6789,"OBJECTIVE_COMPLETE;123;1"`: Verifies the first objective for the quest with an ID of `123` is completed.
 - `OBJECTIVE_INCOMPLETE`
-  - Description: This condition checks to see if a given objective on an active quest is incomplete. The player MUST be on the quest; else the check will always return `false`.
+  - Note: This condition will automatically conduct a `QUEST_ACTIVE` condition check.
+  - Description: This condition checks to see if a given objective on an active quest is incomplete.
   - Usage:
     - `12345,6789,"OBJECTIVE_INCOMPLETE;123;1"`: Verifies the first objective for the quest with an ID of `123` is incomplete.
 
