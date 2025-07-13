@@ -53,4 +53,4 @@ _If any condition fails its check, then the gossip will not be selected. Nothing
 ## Chaining Conditions Together
 Conditions can be chained together by separating them with a comma. You can have any number of conditions, provided the given type is supported. An example of chaining together a couple of conditions:
 
-`12345,6789,"!CT_EXPANSION;14,QUEST_ACTIVE;123"`: Verifies the player is not in Shadowlands for Chromie Time and that they're on the quest with an ID of `123`.
+`12345,6789,"QUEST_ACTIVE;123,LEVEL_LOWER;60"`: Verifies the player is actively on quest `123` and their level is lower than 60.
